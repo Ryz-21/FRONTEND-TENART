@@ -56,23 +56,23 @@ export function Chapters({
           ) : (
             <div className="receipt">
               <div className="receipt-top">
-                <span>ORDER CONFIRMED</span>
+                <span>{copy.chapters.orderConfirmed}</span>
                 <strong>
                   <FiCheck />
                 </strong>
               </div>
               <div className="receipt-line">
-                <span>Chaqueta Forma / M</span>
-                <b>S/ 189.00</b>
+                <span>{copy.chapters.productLine}</span>
+                <b>{copy.chapters.currency} 189.00</b>
               </div>
               <div className="receipt-line">
-                <span>Envío Lima Metropolitana</span>
-                <b>S/ 12.00</b>
+                <span>{copy.chapters.shippingLine}</span>
+                <b>{copy.chapters.currency} 12.00</b>
               </div>
               <hr />
               <div className="receipt-total">
-                <span>Total</span>
-                <b>S/ 201.00</b>
+                <span>{copy.chapters.totalLabel}</span>
+                <b>{copy.chapters.currency} 201.00</b>
               </div>
               <small>
                 {copy.chapters.approved}

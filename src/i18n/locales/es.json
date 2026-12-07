@@ -64,7 +64,12 @@
         "Regresa",
         "Estado del pedido y una marca que quiere volver a ver."
       ]
-    ]
+    ],
+    "orderConfirmed": "PEDIDO CONFIRMADO",
+    "productLine": "Chaqueta Forma / M",
+    "shippingLine": "Envío Lima Metropolitana",
+    "totalLabel": "Total",
+    "currency": "S/"
   },
   "contact": {
     "kicker": "Tu siguiente tienda empieza aquí",

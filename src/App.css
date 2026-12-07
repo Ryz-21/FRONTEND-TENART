@@ -91,8 +91,9 @@ button {
 }
 .topbar {
   align-items: center;
-  background: color-mix(in srgb, var(--paper) 88%, transparent);
-  backdrop-filter: none;
+  background: color-mix(in srgb, var(--paper) 68%, transparent);
+  backdrop-filter: blur(18px) saturate(135%);
+  border-bottom: 1px solid color-mix(in srgb, var(--ink) 12%, transparent);
   box-shadow: 0 1px 0 transparent;
   display: flex;
   justify-content: space-between;
@@ -183,8 +184,12 @@ button {
   gap: 19px;
 }
 .nav-cta {
+  align-items: center;
   border-bottom: 1px solid var(--ink);
   color: var(--ink);
+  display: inline-flex;
+  gap: 7px;
+  white-space: nowrap;
   padding-bottom: 5px;
 }
 .nav-cta svg,
@@ -353,7 +358,10 @@ h2 i {
 }
 .showcase {
   align-self: center;
-  background: #ede8e0;
+  background: color-mix(in srgb, #ede8e0 55%, transparent);
+  backdrop-filter: blur(18px) saturate(125%);
+  border: 1px solid rgba(255, 255, 255, .58);
+  box-shadow: 0 24px 70px rgba(49, 39, 31, .12), inset 0 1px 0 rgba(255,255,255,.7);
   padding: 13px;
 }
 .showcase-head {
@@ -370,6 +378,8 @@ h2 i {
   display: flex;
   flex-direction: column;
   min-height: 510px;
+  border: 1px solid rgba(255,255,255,.32);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.3);
   overflow: hidden;
   padding: 25px;
   position: relative;
@@ -461,7 +471,9 @@ h2 i {
   align-items: center;
   display: flex;
   justify-content: space-between;
-  padding: 14px 3px 1px;
+  background: rgba(255,255,255,.2);
+  border: 1px solid rgba(255,255,255,.45);
+  padding: 14px 13px 10px;
 }
 .brand-picker div {
   display: flex;
@@ -606,6 +618,8 @@ h2 i {
   display: grid;
   gap: 5vw;
   grid-template-columns: repeat(3, 1fr);
+  background: color-mix(in srgb, var(--paper) 66%, transparent);
+  backdrop-filter: blur(14px);
   padding-bottom: 105px;
   padding-top: 105px;
 }
@@ -674,7 +688,10 @@ h2 i {
   background: var(--blue);
 }
 .receipt {
-  background: var(--paper);
+  background: color-mix(in srgb, var(--paper) 82%, transparent);
+  backdrop-filter: blur(16px) saturate(120%);
+  border: 1px solid rgba(255,255,255,.7);
+  box-shadow: 0 24px 45px rgba(12, 25, 30, .16), inset 0 1px 0 rgba(255,255,255,.75);
   color: var(--ink);
   margin-left: auto;
   max-width: 330px;
@@ -730,7 +747,8 @@ h2 i {
   padding-top: 20px;
 }
 .yape-device {
-  background: #d7d4d0;
+  background: rgba(255,255,255,.35);
+  backdrop-filter: blur(12px);
   border: 7px solid #d5d3d0;
   border-radius: 35px;
   box-shadow: 0 25px 55px rgba(16, 25, 30, 0.25);
@@ -958,7 +976,20 @@ h2 i {
   background: var(--wine);
   color: var(--paper);
   padding: 150px 8vw;
+  overflow: hidden;
+  position: relative;
   text-align: center;
+}
+.contact-section::before {
+  background: radial-gradient(circle, rgba(255,255,255,.16), transparent 62%);
+  content: '';
+  height: 500px;
+  left: 50%;
+  pointer-events: none;
+  position: absolute;
+  top: 0;
+  transform: translateX(-50%);
+  width: 700px;
 }
 .contact-section .kicker {
   color: #fff;

@@ -64,7 +64,12 @@
         "Return",
         "Order status and a brand customers want to see again."
       ]
-    ]
+    ],
+    "orderConfirmed": "ORDER CONFIRMED",
+    "productLine": "Forma jacket / M",
+    "shippingLine": "Lima Metropolitan delivery",
+    "totalLabel": "Total",
+    "currency": "$"
   },
   "contact": {
     "kicker": "Your next store starts here",
