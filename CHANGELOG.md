@@ -30,6 +30,7 @@ Todos los cambios relevantes de `WEB-SAAS-LANDING` se documentan en este archivo
 - Mockup de teléfono para recepción de pagos con Yape.
 - Métodos de pago Visa, Yape y PayPal según idioma.
 - Favicon personalizado de la llamita con poncho.
+- Política de embedding restringida a `https://leovaldiviasuasnabar.dev`.
 - Navbar fijo y responsive.
 - Home visible como texto en la navegación.
 - Estado activo de navegación según la sección visible.
