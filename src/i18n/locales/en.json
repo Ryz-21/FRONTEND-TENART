@@ -1,0 +1,79 @@
+{
+  "nav": {
+    "home": "Home",
+    "product": "Product",
+    "payments": "Payments",
+    "process": "How it works",
+    "contact": "Let's talk"
+  },
+  "hero": {
+    "kicker": "Ecommerce SaaS for fashion brands",
+    "title": "Your brand.<br>Your store.<br><i>No limits.</i>",
+    "lede": "A commerce platform that adapts to your brand personality, not the other way around.",
+    "primary": "Build my store",
+    "secondary": "See how it works",
+    "proof": "Visa · PayPal",
+    "proofText": "Ready to sell in Peru and beyond.",
+    "preview": "Tenant live preview",
+    "online": "● online",
+    "tryIdentity": "Try another identity",
+    "shop": "Shop / Journal / About",
+    "bag": "Bag (0)",
+    "explore": "Explore collection",
+    "collection": "New collection / 2026"
+  },
+  "chapters": {
+    "introLabel": "01 / The platform",
+    "introTitle": "Technology adapts.<br><i>Your identity stays.</i>",
+    "introText": "You do not need to rebuild your brand around a template. Tenart turns the way you sell into a digital experience customers recognize from the first click.",
+    "capabilities": [
+      [
+        "01",
+        "A store that speaks your language",
+        "Logo, colors, type, domain and selling rules under your brand identity."
+      ],
+      [
+        "02",
+        "Frictionless checkout",
+        "Visa with Mercado Pago. PayPal for international customers."
+      ],
+      [
+        "03",
+        "From cart to doorstep",
+        "Addresses, order statuses and clear communication in one journey."
+      ]
+    ],
+    "paymentKicker": "Getting paid is part of the experience",
+    "paymentTitle": "Visa<br><i>and PayPal.</i>",
+    "paymentText": "Your customer chooses how to pay. You receive the order, status and confirmation in one place.",
+    "approved": "Payment approved · Mercado Pago",
+    "delivery": "Estimated delivery: Mar 18 — 20",
+    "processLabel": "02 / The journey",
+    "processTitle": "From first visit<br />to <i>first repurchase.</i>",
+    "processText": "A clear operation for you. A considered experience for your customer.",
+    "process": [
+      [
+        "Discover",
+        "Catalog, filters and an identity that invites people to stay."
+      ],
+      [
+        "Buy",
+        "Cart, address and payment in a few steps."
+      ],
+      [
+        "Return",
+        "Order status and a brand customers want to see again."
+      ]
+    ]
+  },
+  "contact": {
+    "kicker": "Your next store starts here",
+    "title": "Let's make it<br><i>look like you.</i>",
+    "button": "Talk about your brand",
+    "note": "Reply within 24 hours · Peru",
+    "whatsappAria": "Contact via WhatsApp",
+    "whatsappLabel": "Message me on WhatsApp",
+    "whatsappMessage": "Hi, I saw Tenart's landing page and would like to learn more about my store."
+  },
+  "footer": "Commerce, with character."
+}

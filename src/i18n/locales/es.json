@@ -1,0 +1,79 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "product": "Producto",
+    "payments": "Pagos",
+    "process": "Cómo funciona",
+    "contact": "Hablemos"
+  },
+  "hero": {
+    "kicker": "SaaS ecommerce para marcas de moda",
+    "title": "Tu marca.<br>Tu tienda.<br><i>Sin límites.</i>",
+    "lede": "Una plataforma de comercio que se adapta a la personalidad de tu marca, no al revés.",
+    "primary": "Quiero mi tienda",
+    "secondary": "Ver cómo funciona",
+    "proof": "Visa · Yape · PayPal",
+    "proofText": "Pagos listos para vender en Perú y fuera.",
+    "preview": "Vista previa del tenant",
+    "online": "● online",
+    "tryIdentity": "Prueba otra identidad",
+    "shop": "Shop / Journal / About",
+    "bag": "Bag (0)",
+    "explore": "Explorar colección",
+    "collection": "Nueva colección / 2026"
+  },
+  "chapters": {
+    "introLabel": "01 / La plataforma",
+    "introTitle": "La tecnología se adapta.<br><i>Tu identidad permanece.</i>",
+    "introText": "No necesitas reconstruir tu marca alrededor de una plantilla. Tenart convierte tu forma de vender en una experiencia digital que tus clientes reconocen desde el primer clic.",
+    "capabilities": [
+      [
+        "01",
+        "Una tienda que habla tu idioma",
+        "Logo, colores, tipografías, dominio y reglas de venta bajo la identidad de tu marca."
+      ],
+      [
+        "02",
+        "Cobros sin fricción",
+        "Visa y Yape con Mercado Pago. PayPal para tus clientes internacionales."
+      ],
+      [
+        "03",
+        "Del carrito a la puerta",
+        "Direcciones, estados del pedido y comunicación clara en un solo recorrido."
+      ]
+    ],
+    "paymentKicker": "Cobrar también es parte de la experiencia",
+    "paymentTitle": "Visa, Yape<br><i>y PayPal.</i>",
+    "paymentText": "Tu cliente elige cómo pagar. Tú recibes el pedido, el estado y la confirmación en un solo lugar.",
+    "approved": "Pago aprobado · Mercado Pago",
+    "delivery": "Entrega estimada: 18 — 20 Mar",
+    "processLabel": "02 / El recorrido",
+    "processTitle": "De la primera visita<br />a la <i>primera recompra.</i>",
+    "processText": "Una operación clara para ti. Una experiencia cuidada para tu cliente.",
+    "process": [
+      [
+        "Descubre",
+        "Catálogo, filtros y una identidad que invita a quedarse."
+      ],
+      [
+        "Compra",
+        "Carrito, dirección y pago en pocos pasos."
+      ],
+      [
+        "Regresa",
+        "Estado del pedido y una marca que quiere volver a ver."
+      ]
+    ]
+  },
+  "contact": {
+    "kicker": "Tu siguiente tienda empieza aquí",
+    "title": "Hagamos que<br><i>se parezca a ti.</i>",
+    "button": "Conversemos sobre tu marca",
+    "note": "Respuesta en menos de 24 horas · Perú",
+    "whatsappAria": "Contactar por WhatsApp",
+    "whatsappLabel": "Comunícate por WhatsApp",
+    "whatsappMessage": "Hola, vi la landing de Tenart y quiero conocer más sobre mi tienda."
+  },
+  "footer": "Commerce, con carácter."
+}
